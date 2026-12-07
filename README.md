@@ -2,7 +2,7 @@
 
 **Plan service events your whole club can actually join.** A web app that helps student organizations of 15–100 people discover real group volunteer opportunities, learn why each cause matters, and plan the whole day, from team splits and rides to a ready-to-send email to the organization.
 
-**Live prototype:** [annalise-smith.github.io/Project3_CS5167_ServeQuest](https://annalise-smith.github.io/Project3_CS5167_ServeQuest/) · **Source code:** [github.com/annalise-smith/Project3_CS5167_ServeQuest](https://github.com/annalise-smith/Project3_CS5167_ServeQuest)) · **Demo video:** [ServeQuest Demo Video](#demo-video)
+**Live prototype:** [annalise-smith.github.io/Project3_CS5167_ServeQuest](https://annalise-smith.github.io/Project3_CS5167_ServeQuest/) · **Source code:** [github.com/annalise-smith/Project3_CS5167_ServeQuest](https://github.com/annalise-smith/Project3_CS5167_ServeQuest) · **Demo video:** [ServeQuest Demo Video](https://youtu.be/paMQ6ha4Zls)
 
 ## The Problem
 
@@ -240,4 +240,4 @@ AI (Claude, by Anthropic) was used to research volunteering statistics and verif
 
 ## Demo Video
 
-[ServeQuest Demo Video](#) *(add link)*
+[ServeQuest Demo Video](https://youtu.be/paMQ6ha4Zls)  
