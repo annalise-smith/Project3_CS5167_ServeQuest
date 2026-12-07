@@ -1,13 +1,8 @@
-# ServeQuest
+# ServeQuest by Annalise Smith
 
 **Plan service events your whole club can actually join.** A web app that helps student organizations of 15–100 people discover real group volunteer opportunities, learn why each cause matters, and plan the whole day, from team splits and rides to a ready-to-send email to the organization.
 
-**Live prototype:** [YOUR-USERNAME.github.io/ServeQuest](https://YOUR-USERNAME.github.io/ServeQuest/) · **Source code:** [github.com/YOUR-USERNAME/ServeQuest](https://github.com/YOUR-USERNAME/ServeQuest) · **Demo video:** [ServeQuest Demo Video](#demo-video)
-
-## Team
-
-- Your Name
-- Teammate (with instructor permission)
+**Live prototype:** [annalise-smith.github.io/Project3_CS5167_ServeQuest](https://annalise-smith.github.io/Project3_CS5167_ServeQuest/) · **Source code:** [github.com/annalise-smith/Project3_CS5167_ServeQuest](https://github.com/annalise-smith/Project3_CS5167_ServeQuest)) · **Demo video:** [ServeQuest Demo Video](#demo-video)
 
 ## The Problem
 
@@ -96,7 +91,7 @@ ServeQuest works best as **the planning layer for group service**. A club can di
 
 ## The ServeQuest Interface
 
-The prototype is live at [YOUR-USERNAME.github.io/ServeQuest](https://YOUR-USERNAME.github.io/ServeQuest/). It is fully clickable. Plans, XP and badges are saved in your browser's local storage, and nothing is sent anywhere.
+The prototype is live at [annalise-smith.github.io/Project3_CS5167ServeQuest](https://annalise-smith.github.io/Project3_CS5167_ServeQuest/). It is fully clickable. Plans, XP and badges are saved in your browser's local storage, and nothing is sent anywhere.
 
 **1. Home: set your crew size**
 
@@ -231,7 +226,7 @@ ServeQuest is a front-end-only single-page app written in **plain HTML, CSS and 
 
 ## Use of AI
 
-AI (Claude, by Anthropic) was used to research volunteering statistics and verify the organizations' group volunteer pages, to generate the prototype's HTML, CSS and JavaScript, to test it in a headless browser and capture the screenshots, and to draft this documentation. *(Team: edit this section to describe exactly how you used AI and what you designed, changed or wrote yourselves.)*
+AI (Claude, by Anthropic) was used to research volunteering statistics and verify the organizations' group volunteer pages, to help generate the first draft of the prototype, and to draft this documentation.
 
 ## Future Work
 
@@ -246,5 +241,3 @@ AI (Claude, by Anthropic) was used to research volunteering statistics and verif
 ## Demo Video
 
 [ServeQuest Demo Video](#) *(add link)*
-
-**Suggested demo flow (about 3 minutes):** set crew size to 60 on Home → Explore and point out the fit badges → turn on *Everyone serves at the same time* → open Habitat Build Day to show the team split → Get in touch and preview the email → Learn Causes, flip a card → Cause Match quiz → plan Rise Against Hunger (Basics → Crew → Timeline → Share) → save → My Quests, mark complete, badges and confetti → flip on dark mode.
