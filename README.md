@@ -226,7 +226,7 @@ ServeQuest is a front-end-only single-page app written in **plain HTML, CSS and 
 
 ## Use of AI
 
-AI (Claude, by Anthropic) was used to research volunteering statistics and verify the organizations' group volunteer pages, to help generate the first draft of the prototype, and to draft this documentation.
+AI (Claude, by Anthropic) was used to research volunteering statistics and verify the organizations' group volunteer pages, to help generate the draft of the prototype, and to draft this documentation.
 
 ## Future Work
 
